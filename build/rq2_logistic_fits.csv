@@ -1,0 +1,7 @@
+player,noise,fitted_floor,crossing,share_of_bootstrap_fits_that_cross,ci
+Heuristic,eye,1.07,,0.0,n/a
+Heuristic,hand,1.2,,0.0,n/a
+DynaQ,eye,0.856,77.0,0.79,65.6-97.9
+DynaQ,hand,0.832,90.2,0.81,80.6-128.8
+DynaQ-replay,eye,0.911,,0.01,n/a
+DynaQ-replay,hand,0.816,73.9,0.82,68.3-93.5

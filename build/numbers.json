@@ -1,0 +1,1000 @@
+{
+ "games": {
+  "Heuristic": 5700,
+  "DynaQ": 3500,
+  "DynaQ-replay": 3500,
+  "Random": 100
+ },
+ "games_total": 12800,
+ "levels": {
+  "Heuristic": {
+   "eye": 36,
+   "hand": 20
+  },
+  "DynaQ": {
+   "eye": 14,
+   "hand": 18
+  },
+  "DynaQ-replay": {
+   "eye": 16,
+   "hand": 16
+  }
+ },
+ "level_ranges": {
+  "Heuristic": {
+   "eye": [
+    5,
+    77
+   ],
+   "hand": [
+    5,
+    95
+   ]
+  },
+  "DynaQ": {
+   "eye": [
+    5,
+    80
+   ],
+   "hand": [
+    5,
+    80
+   ]
+  },
+  "DynaQ-replay": {
+   "eye": [
+    5,
+    75
+   ],
+   "hand": [
+    5,
+    70
+   ]
+  }
+ },
+ "noise_levels_total": 120,
+ "max_noise_rate_gap_pp": 0.13,
+ "seconds_median": {
+  "Heuristic": 22.6,
+  "DynaQ": 18.8,
+  "DynaQ-replay": 39.4
+ },
+ "MCC_chips": 7,
+ "MCC_sessions": 110,
+ "MCC_rallies": 7317,
+ "MCC_rallies_later": 5256,
+ "MCC_mean": 0.847,
+ "MCC_early": 0.7,
+ "MCC_later": 0.847,
+ "HCC_chips": 12,
+ "HCC_sessions": 138,
+ "HCC_rallies": 9528,
+ "HCC_rallies_later": 6887,
+ "HCC_mean": 0.88,
+ "HCC_early": 0.637,
+ "HCC_later": 0.88,
+ "MCC_ci": [
+  0.81,
+  0.906
+ ],
+ "HCC_ci": [
+  0.821,
+  0.948
+ ],
+ "clean": {
+  "Heuristic": 12.07,
+  "DynaQ": 1.165,
+  "DynaQ-replay": 1.042
+ },
+ "clean_ci": {
+  "Heuristic": [
+   11.348,
+   12.829
+  ],
+  "DynaQ": [
+   1.099,
+   1.234
+  ],
+  "DynaQ-replay": [
+   0.998,
+   1.089
+  ]
+ },
+ "random_mean": 0.771,
+ "random_ci": [
+  0.736,
+  0.807
+ ],
+ "clean_early": {
+  "Heuristic": 9.453,
+  "DynaQ": 0.891,
+  "DynaQ-replay": 0.872
+ },
+ "DynaQ_seeds_below_random": 11,
+ "DynaQ_seeds_below_HCC": 20,
+ "DynaQ-replay_seeds_below_random": 9,
+ "DynaQ-replay_seeds_below_HCC": 28,
+ "HCC_sessions_below_random": 44,
+ "MCC_sessions_below_random": 34,
+ "culture_sessions_total": 248,
+ "pct_above_HCC": {
+  "DynaQ": 32.0,
+  "DynaQ-replay": 18.0
+ },
+ "fixed_times_HCC": 13.7,
+ "process_gap_vs_HCC_gap": null,
+ "fixed_clean_min": 5.3,
+ "fixed_clean_max": 26.1,
+ "S5_label_Heuristic": "same mean (2 d.p.)",
+ "S5_label_DynaQ": "same mean (2 d.p.)",
+ "S5_label_DynaQ-replay": "same mean (2 d.p.)",
+ "S5_label_Random": "each mean inside the other's interval",
+ "S5_label_HCC": "same mean (2 d.p.)",
+ "S5_label_MCC": "same mean (2 d.p.)",
+ "wk2_culture_comparisons": 58,
+ "wk2_culture_different": 57,
+ "wk2_culture_worse": 0,
+ "wk2_exceptions": [
+  {
+   "player": "DynaQ",
+   "condition": "eye40",
+   "culture": "HCC",
+   "agent": 0.957,
+   "diff": 0.08,
+   "lo": -0.01,
+   "hi": 0.16,
+   "outcome": "inconclusive"
+  }
+ ],
+ "wk2": {
+  "Heuristic": {
+   "eye05": {
+    "score": 3.4545,
+    "pct": -71.4,
+    "p_adj": 0.0
+   },
+   "eye10": {
+    "score": 2.7229,
+    "pct": -77.4,
+    "p_adj": 0.0
+   },
+   "eye15": {
+    "score": 2.0475,
+    "pct": -83.0,
+    "p_adj": 0.0
+   },
+   "eye25": {
+    "score": 1.5467,
+    "pct": -87.2,
+    "p_adj": 0.0
+   },
+   "eye40": {
+    "score": 1.1519,
+    "pct": -90.5,
+    "p_adj": 0.0
+   },
+   "hand05": {
+    "score": 4.2684,
+    "pct": -64.6,
+    "p_adj": 0.0
+   },
+   "hand10": {
+    "score": 3.6944,
+    "pct": -69.4,
+    "p_adj": 0.0
+   },
+   "hand20": {
+    "score": 2.8957,
+    "pct": -76.0,
+    "p_adj": 0.0
+   },
+   "hand30": {
+    "score": 2.4899,
+    "pct": -79.4,
+    "p_adj": 0.0
+   }
+  },
+  "DynaQ": {
+   "eye05": {
+    "score": 1.2638,
+    "pct": 8.4,
+    "p_adj": 0.1348
+   },
+   "eye10": {
+    "score": 1.08,
+    "pct": -7.3,
+    "p_adj": 0.1042
+   },
+   "eye15": {
+    "score": 1.0887,
+    "pct": -6.6,
+    "p_adj": 0.1497
+   },
+   "eye25": {
+    "score": 1.0268,
+    "pct": -11.9,
+    "p_adj": 0.0027
+   },
+   "eye40": {
+    "score": 0.9568,
+    "pct": -17.9,
+    "p_adj": 0.0
+   },
+   "hand05": {
+    "score": 1.2128,
+    "pct": 4.1,
+    "p_adj": 0.4351
+   },
+   "hand10": {
+    "score": 1.2448,
+    "pct": 6.8,
+    "p_adj": 0.2308
+   },
+   "hand20": {
+    "score": 1.0566,
+    "pct": -9.3,
+    "p_adj": 0.029
+   },
+   "hand30": {
+    "score": 1.1089,
+    "pct": -4.9,
+    "p_adj": 0.2865
+   },
+   "relative": {
+    "score": 1.2003,
+    "pct": 3.0,
+    "p_adj": 0.5622
+   }
+  },
+  "DynaQ-replay": {
+   "eye05": {
+    "score": 1.1051,
+    "pct": 6.1,
+    "p_adj": 0.1412
+   },
+   "eye10": {
+    "score": 1.0446,
+    "pct": 0.3,
+    "p_adj": 0.9302
+   },
+   "eye15": {
+    "score": 1.0784,
+    "pct": 3.5,
+    "p_adj": 0.3354
+   },
+   "eye25": {
+    "score": 1.0851,
+    "pct": 4.1,
+    "p_adj": 0.2512
+   },
+   "eye40": {
+    "score": 1.0044,
+    "pct": -3.6,
+    "p_adj": 0.3108
+   },
+   "hand05": {
+    "score": 1.0769,
+    "pct": 3.4,
+    "p_adj": 0.3438
+   },
+   "hand10": {
+    "score": 1.1158,
+    "pct": 7.1,
+    "p_adj": 0.1063
+   },
+   "hand20": {
+    "score": 1.095,
+    "pct": 5.1,
+    "p_adj": 0.2112
+   },
+   "hand30": {
+    "score": 0.994,
+    "pct": -4.6,
+    "p_adj": 0.2123
+   },
+   "relative": {
+    "score": 1.1932,
+    "pct": 14.5,
+    "p_adj": 0.0
+   }
+  }
+ },
+ "rq2_counts": {
+  "A": 63,
+  "?": 35,
+  "=": 22
+ },
+ "breaking_points": [
+  {
+   "player": "Heuristic",
+   "noise": "eye",
+   "statistical": 55,
+   "prev_tested": 54,
+   "better_again": [
+    57,
+    61
+   ],
+   "mean_below": 74,
+   "mean_there": 0.866,
+   "highest": 77,
+   "mean_highest": 0.845
+  },
+  {
+   "player": "Heuristic",
+   "noise": "hand",
+   "statistical": 90,
+   "prev_tested": 85,
+   "better_again": [],
+   "mean_below": 93,
+   "mean_there": 0.836,
+   "highest": 95,
+   "mean_highest": 0.85
+  },
+  {
+   "player": "DynaQ",
+   "noise": "eye",
+   "statistical": 40,
+   "prev_tested": 25,
+   "better_again": [],
+   "mean_below": 76,
+   "mean_there": 0.858,
+   "highest": 80,
+   "mean_highest": 0.859
+  },
+  {
+   "player": "DynaQ",
+   "noise": "hand",
+   "statistical": 65,
+   "prev_tested": 60,
+   "better_again": [],
+   "mean_below": 80,
+   "mean_there": 0.867,
+   "highest": 80,
+   "mean_highest": 0.867
+  },
+  {
+   "player": "DynaQ-replay",
+   "noise": "eye",
+   "statistical": 50,
+   "prev_tested": 45,
+   "better_again": [],
+   "mean_below": 75,
+   "mean_there": 0.866,
+   "highest": 75,
+   "mean_highest": 0.866
+  },
+  {
+   "player": "DynaQ-replay",
+   "noise": "hand",
+   "statistical": 50,
+   "prev_tested": 45,
+   "better_again": [],
+   "mean_below": 70,
+   "mean_there": 0.871,
+   "highest": 70,
+   "mean_highest": 0.871
+  }
+ ],
+ "highest_level_scores": [
+  0.845,
+  0.85,
+  0.859,
+  0.867,
+  0.866,
+  0.871
+ ],
+ "breaking_points_other_seeds": {
+  "1": [
+   55,
+   90,
+   40,
+   65,
+   50,
+   50
+  ],
+  "2": [
+   55,
+   90,
+   40,
+   65,
+   50,
+   50
+  ],
+  "3": [
+   55,
+   90,
+   40,
+   65,
+   50,
+   50
+  ]
+ },
+ "breaking_points_stable": true,
+ "DynaQ_eye_40_75_range": [
+  0.9,
+  0.96
+ ],
+ "DQR_eye_71_74": [
+  0.885,
+  0.895,
+  0.942,
+  0.936
+ ],
+ "crossing_fits": [
+  {
+   "player": "Heuristic",
+   "noise": "eye",
+   "fit_window": "67-77%",
+   "levels": 5,
+   "games": 500,
+   "slope_per_10pct": -0.042,
+   "first_level_below_088": 74.0,
+   "HCC_crossing": 73.9,
+   "HCC_ci_agent": "50.9-95.7",
+   "HCC_ci_agent+culture": "13.6-138.7",
+   "MCC_crossing": 81.6,
+   "MCC_ci_agent": "-6.0-157.6",
+   "MCC_ci_agent+culture": "-4.6-159.4"
+  },
+  {
+   "player": "Heuristic",
+   "noise": "eye",
+   "fit_window": "62-77%",
+   "levels": 10,
+   "games": 1000,
+   "slope_per_10pct": -0.062,
+   "first_level_below_088": 74.0,
+   "HCC_crossing": 73.9,
+   "HCC_ci_agent": "70.9-81.0",
+   "HCC_ci_agent+culture": "61.7-89.8",
+   "MCC_crossing": 79.2,
+   "MCC_ci_agent": "74.9-91.6",
+   "MCC_ci_agent+culture": "69.2-94.0"
+  },
+  {
+   "player": "Heuristic",
+   "noise": "eye",
+   "fit_window": "57-77%",
+   "levels": 15,
+   "games": 1500,
+   "slope_per_10pct": -0.057,
+   "first_level_below_088": 74.0,
+   "HCC_crossing": 74.4,
+   "HCC_ci_agent": "71.1-81.0",
+   "HCC_ci_agent+culture": "61.6-88.7",
+   "MCC_crossing": 80.1,
+   "MCC_ci_agent": "75.5-90.5",
+   "MCC_ci_agent+culture": "69.5-92.6"
+  },
+  {
+   "player": "Heuristic",
+   "noise": "hand",
+   "fit_window": "85-95%",
+   "levels": 6,
+   "games": 600,
+   "slope_per_10pct": -0.244,
+   "first_level_below_088": 93.0,
+   "HCC_crossing": 92.8,
+   "HCC_ci_agent": "92.2-93.5",
+   "HCC_ci_agent+culture": "89.8-95.5",
+   "MCC_crossing": 94.1,
+   "MCC_ci_agent": "93.4-95.0",
+   "MCC_ci_agent+culture": "91.6-96.0"
+  },
+  {
+   "player": "Heuristic",
+   "noise": "hand",
+   "fit_window": "80-95%",
+   "levels": 7,
+   "games": 700,
+   "slope_per_10pct": -0.216,
+   "first_level_below_088": 93.0,
+   "HCC_crossing": 92.9,
+   "HCC_ci_agent": "92.2-93.7",
+   "HCC_ci_agent+culture": "89.5-96.0",
+   "MCC_crossing": 94.4,
+   "MCC_ci_agent": "93.6-95.4",
+   "MCC_ci_agent+culture": "91.6-96.4"
+  },
+  {
+   "player": "Heuristic",
+   "noise": "hand",
+   "fit_window": "75-95%",
+   "levels": 8,
+   "games": 800,
+   "slope_per_10pct": -0.213,
+   "first_level_below_088": 93.0,
+   "HCC_crossing": 92.9,
+   "HCC_ci_agent": "92.2-93.7",
+   "HCC_ci_agent+culture": "89.6-96.0",
+   "MCC_crossing": 94.4,
+   "MCC_ci_agent": "93.6-95.4",
+   "MCC_ci_agent+culture": "91.6-96.4"
+  },
+  {
+   "player": "DynaQ",
+   "noise": "eye",
+   "fit_window": "70-80%",
+   "levels": 4,
+   "games": 400,
+   "slope_per_10pct": -0.055,
+   "first_level_below_088": 76.0,
+   "HCC_crossing": 75.7,
+   "HCC_ci_agent": "68.7-83.0",
+   "HCC_ci_agent+culture": "50.2-100.8",
+   "MCC_crossing": 81.6,
+   "MCC_ci_agent": "76.6-109.9",
+   "MCC_ci_agent+culture": "63.2-112.6"
+  },
+  {
+   "player": "DynaQ",
+   "noise": "eye",
+   "fit_window": "65-80%",
+   "levels": 5,
+   "games": 500,
+   "slope_per_10pct": -0.034,
+   "first_level_below_088": 76.0,
+   "HCC_crossing": 75.2,
+   "HCC_ci_agent": "64.6-88.9",
+   "HCC_ci_agent+culture": "29.9-115.3",
+   "MCC_crossing": 84.8,
+   "MCC_ci_agent": "76.0-141.8",
+   "MCC_ci_agent+culture": "52.2-141.7"
+  },
+  {
+   "player": "DynaQ",
+   "noise": "eye",
+   "fit_window": "60-80%",
+   "levels": 6,
+   "games": 600,
+   "slope_per_10pct": -0.021,
+   "first_level_below_088": 76.0,
+   "HCC_crossing": 75.1,
+   "HCC_ci_agent": "53.0-106.2",
+   "HCC_ci_agent+culture": "-18.4-172.2",
+   "MCC_crossing": 90.9,
+   "MCC_ci_agent": "-30.8-212.3",
+   "MCC_ci_agent+culture": "-15.8-215.8"
+  },
+  {
+   "player": "DynaQ",
+   "noise": "hand",
+   "fit_window": "70-80%",
+   "levels": 7,
+   "games": 700,
+   "slope_per_10pct": -0.061,
+   "first_level_below_088": 80.0,
+   "HCC_crossing": 80.9,
+   "HCC_ci_agent": "78.2-93.1",
+   "HCC_ci_agent+culture": "66.6-102.6",
+   "MCC_crossing": 86.2,
+   "MCC_ci_agent": "81.7-111.9",
+   "MCC_ci_agent+culture": "75.8-115.2"
+  },
+  {
+   "player": "DynaQ",
+   "noise": "hand",
+   "fit_window": "65-80%",
+   "levels": 8,
+   "games": 800,
+   "slope_per_10pct": -0.034,
+   "first_level_below_088": 80.0,
+   "HCC_crossing": 83.7,
+   "HCC_ci_agent": "78.8-108.8",
+   "HCC_ci_agent+culture": "57.4-129.0",
+   "MCC_crossing": 93.4,
+   "MCC_ci_agent": "84.6-143.7",
+   "MCC_ci_agent+culture": "74.7-150.8"
+  },
+  {
+   "player": "DynaQ",
+   "noise": "hand",
+   "fit_window": "60-80%",
+   "levels": 9,
+   "games": 900,
+   "slope_per_10pct": -0.041,
+   "first_level_below_088": 80.0,
+   "HCC_crossing": 82.5,
+   "HCC_ci_agent": "78.6-92.3",
+   "HCC_ci_agent+culture": "64.6-104.6",
+   "MCC_crossing": 90.5,
+   "MCC_ci_agent": "84.4-108.0",
+   "MCC_ci_agent+culture": "75.8-111.6"
+  },
+  {
+   "player": "DynaQ-replay",
+   "noise": "eye",
+   "fit_window": "65-75%",
+   "levels": 7,
+   "games": 700,
+   "slope_per_10pct": -0.013,
+   "first_level_below_088": 75.0,
+   "HCC_crossing": 94.5,
+   "HCC_ci_agent": "-99.5-247.2",
+   "HCC_ci_agent+culture": "-175.8-261.8",
+   "MCC_crossing": 120.4,
+   "MCC_ci_agent": "-280.8-443.6",
+   "MCC_ci_agent+culture": "-282.5-439.4"
+  },
+  {
+   "player": "DynaQ-replay",
+   "noise": "eye",
+   "fit_window": "60-75%",
+   "levels": 8,
+   "games": 800,
+   "slope_per_10pct": -0.013,
+   "first_level_below_088": 75.0,
+   "HCC_crossing": 93.6,
+   "HCC_ci_agent": "-138.4-282.9",
+   "HCC_ci_agent+culture": "-207.5-340.5",
+   "MCC_crossing": 118.4,
+   "MCC_ci_agent": "-360.3-491.6",
+   "MCC_ci_agent+culture": "-321.0-487.6"
+  },
+  {
+   "player": "DynaQ-replay",
+   "noise": "eye",
+   "fit_window": "55-75%",
+   "levels": 9,
+   "games": 900,
+   "slope_per_10pct": -0.021,
+   "first_level_below_088": 75.0,
+   "HCC_crossing": 85.2,
+   "HCC_ci_agent": "33.0-189.8",
+   "HCC_ci_agent+culture": "15.7-222.3",
+   "MCC_crossing": 100.6,
+   "MCC_ci_agent": "-4.4-292.0",
+   "MCC_ci_agent+culture": "11.2-299.2"
+  },
+  {
+   "player": "DynaQ-replay",
+   "noise": "hand",
+   "fit_window": "60-70%",
+   "levels": 7,
+   "games": 700,
+   "slope_per_10pct": -0.06,
+   "first_level_below_088": 70.0,
+   "HCC_crossing": 70.3,
+   "HCC_ci_agent": "67.7-82.7",
+   "HCC_ci_agent+culture": "54.0-91.8",
+   "MCC_crossing": 75.8,
+   "MCC_ci_agent": "71.2-104.4",
+   "MCC_ci_agent+culture": "64.9-105.2"
+  },
+  {
+   "player": "DynaQ-replay",
+   "noise": "hand",
+   "fit_window": "55-70%",
+   "levels": 8,
+   "games": 800,
+   "slope_per_10pct": -0.05,
+   "first_level_below_088": 70.0,
+   "HCC_crossing": 70.9,
+   "HCC_ci_agent": "68.0-78.6",
+   "HCC_ci_agent+culture": "55.5-89.1",
+   "MCC_crossing": 77.5,
+   "MCC_ci_agent": "72.7-92.1",
+   "MCC_ci_agent+culture": "65.4-94.5"
+  },
+  {
+   "player": "DynaQ-replay",
+   "noise": "hand",
+   "fit_window": "50-70%",
+   "levels": 9,
+   "games": 900,
+   "slope_per_10pct": -0.043,
+   "first_level_below_088": 70.0,
+   "HCC_crossing": 71.7,
+   "HCC_ci_agent": "68.1-79.1",
+   "HCC_ci_agent+culture": "54.5-90.8",
+   "MCC_crossing": 79.4,
+   "MCC_ci_agent": "74.0-92.4",
+   "MCC_ci_agent+culture": "65.0-96.2"
+  }
+ ],
+ "crossing_fixed_hand_80_95": {
+  "crossing": 92.9,
+  "ci_agent": "92.2-93.7",
+  "ci_agent_culture": "89.5-96.0"
+ },
+ "crossing_other_min_width": 9.9,
+ "crossing_other_max_width": 421.3,
+ "logistic_pairs_without_crossing": 3,
+ "logistic_pairs_with_bootstrap_crossing_below_half": 3,
+ "DynaQ_hidden": 1.094,
+ "DynaQ_hidden_pct": -6.2,
+ "DynaQ-replay_hidden": 0.817,
+ "DynaQ-replay_hidden_pct": -21.6,
+ "rq3": [
+  {
+   "player": "DynaQ",
+   "test": "hidden vs clean",
+   "hidden": 1.094,
+   "diff": -0.07,
+   "lo": -0.17,
+   "hi": 0.02,
+   "p_adj": 0.163,
+   "outcome": "inconclusive"
+  },
+  {
+   "player": "DynaQ",
+   "test": "hidden vs HCC",
+   "hidden": 1.094,
+   "diff": 0.21,
+   "lo": 0.12,
+   "hi": 0.31,
+   "p_adj": 0.0,
+   "outcome": "different"
+  },
+  {
+   "player": "DynaQ",
+   "test": "hidden vs MCC",
+   "hidden": 1.094,
+   "diff": 0.25,
+   "lo": 0.16,
+   "hi": 0.32,
+   "p_adj": 0.0,
+   "outcome": "different"
+  },
+  {
+   "player": "DynaQ-replay",
+   "test": "hidden vs clean",
+   "hidden": 0.817,
+   "diff": -0.23,
+   "lo": -0.28,
+   "hi": -0.17,
+   "p_adj": 0.0,
+   "outcome": "different"
+  },
+  {
+   "player": "DynaQ-replay",
+   "test": "hidden vs HCC",
+   "hidden": 0.817,
+   "diff": -0.06,
+   "lo": -0.14,
+   "hi": 0.01,
+   "p_adj": 0.119,
+   "outcome": "inconclusive"
+  },
+  {
+   "player": "DynaQ-replay",
+   "test": "hidden vs MCC",
+   "hidden": 0.817,
+   "diff": -0.03,
+   "lo": -0.1,
+   "hi": 0.02,
+   "p_adj": 0.233,
+   "outcome": "equivalent"
+  }
+ ],
+ "ball_only": {
+  "random": {
+   "n": 100,
+   "mean": 0.771,
+   "ci": [
+    0.74,
+    0.81
+   ]
+  },
+  "always0": {
+   "n": 100,
+   "mean": 0.819,
+   "ci": [
+    0.78,
+    0.86
+   ]
+  },
+  "always1": {
+   "n": 100,
+   "mean": 0.78,
+   "ci": [
+    0.75,
+    0.81
+   ]
+  },
+  "always2": {
+   "n": 100,
+   "mean": 1.854,
+   "ci": [
+    1.67,
+    2.05
+   ]
+  },
+  "ruleA": {
+   "n": 100,
+   "mean": 0.78,
+   "ci": [
+    0.75,
+    0.81
+   ]
+  },
+  "ruleB": {
+   "n": 100,
+   "mean": 1.514,
+   "ci": [
+    1.35,
+    1.69
+   ]
+  }
+ },
+ "process_gap": {
+  "process_diff": 0.1,
+  "dynaq_minus_hcc": 0.29
+ },
+ "process_check": {
+  "n": 100,
+  "per": 1.165,
+  "single": 1.267,
+  "identical": 0,
+  "within_0001": 1,
+  "closest": 0.0004
+ },
+ "fixed_rerun_2026_11_11": {
+  "clean": 12.147,
+  "eye77": 0.847,
+  "hand95": 0.838
+ },
+ "rerun_learning": {
+  "games": 104,
+  "identical": 104,
+  "conditions": 23
+ },
+ "rerun_unseeded": {
+  "Heuristic": {
+   "saved": 12.07,
+   "reruns": [
+    12.473,
+    12.147
+   ],
+   "diffs": [
+    0.404,
+    0.077
+   ],
+   "diff_ci": [
+    [
+     -0.613,
+     1.411
+    ],
+    [
+     -0.975,
+     1.149
+    ]
+   ],
+   "identical_seeds": [
+    0,
+    0
+   ],
+   "n": [
+    100,
+    100
+   ],
+   "reruns_vs_HCC_lo": [
+    10.897,
+    10.504
+   ]
+  },
+  "Random": {
+   "saved": 0.771,
+   "reruns": [
+    0.801,
+    0.775
+   ],
+   "diffs": [
+    0.03,
+    0.004
+   ],
+   "diff_ci": [
+    [
+     -0.02,
+     0.08
+    ],
+    [
+     -0.042,
+     0.051
+    ]
+   ],
+   "identical_seeds": [
+    0,
+    0
+   ],
+   "n": [
+    100,
+    100
+   ]
+  }
+ },
+ "fixed_rerun_11nov": {
+  "clean": {
+   "rerun": 12.147,
+   "saved": 12.07,
+   "n": 100
+  },
+  "eye77": {
+   "rerun": 0.847,
+   "saved": 0.845,
+   "n": 100
+  },
+  "hand95": {
+   "rerun": 0.838,
+   "saved": 0.85,
+   "n": 100
+  }
+ },
+ "rerun_seeded": {
+  "A_Heuristic_clean": {
+   "seeds": 30,
+   "identical": 30,
+   "seeded_mean": 11.296,
+   "main_mean_same_seeds": 11.418,
+   "diff_ci": [
+    -1.88,
+    1.621
+   ]
+  },
+  "A_Heuristic_eye77": {
+   "seeds": 100,
+   "identical": 100,
+   "seeded_mean": 0.89,
+   "main_mean_same_seeds": 0.845,
+   "diff_ci": [
+    -0.02,
+    0.109
+   ]
+  },
+  "A_Random_clean": {
+   "seeds": 100,
+   "identical": 100,
+   "seeded_mean": 0.785,
+   "main_mean_same_seeds": 0.771,
+   "diff_ci": [
+    -0.035,
+    0.062
+   ]
+  },
+  "B_Heuristic_clean": {
+   "seeds": 30,
+   "identical": 30,
+   "same_as_setA": 30,
+   "seeded_mean": 11.296
+  },
+  "B_Random_clean": {
+   "seeds": 30,
+   "identical": 30,
+   "same_as_setA": 30,
+   "seeded_mean": 0.789
+  }
+ },
+ "rerun_conclusions": {
+  "fixed_clean_all_reruns_above_HCC": true,
+  "random_reruns": [
+   0.801,
+   0.775
+  ]
+ },
+ "early_later": {
+  "DynaQ_clean": [
+   0.891,
+   1.165
+  ],
+  "DynaQ_eye40": [
+   0.888,
+   0.957
+  ],
+  "DynaQ_hand30": [
+   0.92,
+   1.109
+  ],
+  "DynaQ-replay_clean": [
+   0.872,
+   1.042
+  ],
+  "DynaQ-replay_eye40": [
+   0.861,
+   1.004
+  ],
+  "DynaQ-replay_hand30": [
+   0.954,
+   0.994
+  ]
+ }
+}

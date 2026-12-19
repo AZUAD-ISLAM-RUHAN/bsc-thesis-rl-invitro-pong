@@ -1,0 +1,6 @@
+# Culture data is downloaded separately (see README)
+data/
+# Output of the reproduce/ notebooks
+rerun_results/
+__pycache__/
+.ipynb_checkpoints/

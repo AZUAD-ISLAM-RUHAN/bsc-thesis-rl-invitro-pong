@@ -1,0 +1,13 @@
+# Exact versions of the environment in which build_all.py, check_thesis_numbers.py and the
+# reruns in Appendix B were run (15 Nov 2026). Python 3.13.
+# The original games ran on Google Colab with gym 0.26.2 and Colab's default numpy/pandas;
+# DynaQ and DynaQ-replay games replayed in this environment matched the Colab results exactly.
+gym==0.26.2
+dill==0.4.1
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2
+scipy==1.18.1
+# The authors' Pong engine is not on PyPI; clone it at the pinned commit:
+#   git clone https://github.com/aswinpaul/adaptive-behaviour
+#   git -C adaptive-behaviour checkout dba7c2b1e0e20a92d05187f4771aeef9e5084e3f
